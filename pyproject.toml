@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-search-pipeline"
+version = "0.1.0"
+description = "FAISS + Sentence Transformers semantic search pipeline with Flask API"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "Ashmit Singh", email = "connect.ashmit.singh@proton.me"}]
+keywords = ["semantic-search", "faiss", "sentence-transformers", "nlp", "flask"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+    "sentence-transformers>=2.2.0",
+    "faiss-cpu>=1.7.0",
+    "flask>=2.0.0",
+    "numpy>=1.21.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
+
+[project.urls]
+Homepage = "https://github.com/Ashmit-Singh/semantic-search"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["semantic_search*"]
